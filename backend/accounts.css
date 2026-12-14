@@ -1,0 +1,31 @@
+*{box-sizing:border-box}
+body{margin:0;padding:clamp(22px,7vh,85px) 16px 28px;background:#f3f5fb;color:#172644;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif;display:flex;flex-direction:column;align-items:center;min-height:100svh}
+main{width:min(434px,100%);border:1px solid #dce2ed;overflow:hidden;background:#fff;border-radius:16px;margin-block:auto}
+header{display:flex;gap:12px;align-items:center;background:#172b4b;color:#fff;font-weight:650;font-size:20px;padding:20px 28px}
+section{padding:26px 30px}
+h1{font-size:25px;line-height:1.35;margin:0}
+p,small{color:#536480;overflow-wrap:anywhere}
+p{margin:7px 0 18px}
+small{display:block;margin-top:16px;font-size:13px}
+label{display:block;font-size:14px;font-weight:600;color:#31425d;margin:13px 0}
+input{font:inherit;font-size:16px;font-weight:400;display:block;width:100%;padding:11px 13px;border-radius:9px;background:#fafbfe;border:1px solid #c1cbe0;margin:5px 0;color:#172644;min-height:46px}
+button,.button{display:flex;align-items:center;justify-content:center;min-height:46px;width:100%;margin:20px 0 12px;padding:9px;border-radius:9px;border:0;background:#4338ca;color:#fff;cursor:pointer;font:inherit;font-weight:650}
+button:hover,.button:hover{background:#322d9a;text-decoration:none}
+input:focus-visible,a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #6d72dc;outline-offset:2px}
+nav,.exit{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:18px}
+.exit form{flex:1}
+.exit button{margin:0}
+a{color:#4338ca;font-size:14px;text-decoration:none;font-weight:600}
+a:hover{text-decoration:underline}
+.front{margin:19px auto 0}
+summary{cursor:pointer;font-weight:650;padding:14px 0}
+details{border-bottom:1px solid #e3e7ef;padding-bottom:4px}
+.light,.hint{background:#f0f3ff;color:#37399b}
+.light:hover{background:#e2e7fd}
+[role=alert],.hint,[role=status]{font-size:14px;padding:11px 13px;border-radius:9px;margin:10px 0}
+[role=alert]{color:#a1283d;background:#fff0f2}
+[role=status]{color:#135c4e;background:#e9f7f0}
+pre{font-size:17px;letter-spacing:.02em;padding:16px;background:#f1f4fa;text-align:center;user-select:all;white-space:pre-wrap;word-break:break-all}
+@media(max-width:400px){section,header{padding:20px}.exit{gap:6px}.exit button{font-size:14px}}
+body{padding-top:max(22px,env(safe-area-inset-top));padding-bottom:max(28px,env(safe-area-inset-bottom));padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+button,a,summary{touch-action:manipulation}

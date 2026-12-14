@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+    background-color: #f8fafc;
+    color: #0f172a;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+.device-cache{margin-top:14px;padding:12px 0 0;border-top:1px solid #dce3ee;font-size:13px;color:#36435c}
+.device-cache>div,.device-cache strong,.device-cache label,.device-cache span{display:flex;align-items:center;gap:7px}
+.device-cache>div{justify-content:space-between;gap:8px}
+.device-cache p{margin-block:5px}
+.device-cache small{display:block;color:#55647b;line-height:1.6;font-size:12px;padding-top:4px}
+.device-cache button{color:#4338ca;font-weight:600;min-height:30px;min-width:30px;display:inline-grid;place-items:center}
+.device-cache button:disabled{opacity:.48}
+.device-cache input{width:16px;height:16px;accent-color:#4338ca}
+.study-web .web-tools>.relative>div{max-height:calc(100dvh - 130px - env(safe-area-inset-top));overflow:auto;width:min(335px,88vw);overscroll-behavior:contain}
+.study-web,.study-web>header,.study-web>nav{padding-inline-start:env(safe-area-inset-left);padding-inline-end:env(safe-area-inset-right)}
+.study-web>header{padding-top:env(safe-area-inset-top);background:white}
+@media(max-width:1023px){
+ .study-web{min-height:100svh;padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+ .study-web>nav{padding-bottom:max(7px,env(safe-area-inset-bottom));padding-top:6px}
+ .study-web>nav button{min-height:46px;font-size:12px;gap:4px}
+ .study-web>nav svg{width:20px;height:20px}
+ .study-web button,.study-web a,.study-web summary{touch-action:manipulation}
+ .study-web .web-tools>.relative>div{position:fixed;right:max(12px,env(safe-area-inset-right));top:calc(50px + env(safe-area-inset-top));margin:0}
+ .study-web .web-title-row{min-height:54px;padding-block:5px}
+ .study-web .web-tools button,.study-web .web-tools>a{min-height:38px}
+ .study-web :is(textarea,input:not([type=checkbox]):not([type=radio]),select){font-size:16px}
+ .study-web .nc-input,.study-web textarea,.study-web input{scroll-margin-bottom:115px;scroll-margin-top:calc(115px + env(safe-area-inset-top))}
+ .study-web .nc-btn,.study-web .nc-primary,.study-web .nc-tabs button,.study-web .nc-audio button{min-height:42px}
+ .study-web .nc-lines button,.study-web .nc-list button{min-height:44px}
+ .study-web .nc-playbox{padding:22px 8px;gap:9px}
+ .study-web .nc-playbox button{padding:12px 15px}
+ .study-web .nc-tasks button{min-height:49px}
+ .study-web audio,.study-web video{max-width:100%;min-width:0}
+ .study-web .nc-audio select{min-height:42px}
+ .study-web .nc-studio>section{scroll-margin-top:calc(106px + env(safe-area-inset-top))}
+}
+@media(max-width:500px){
+ .study-web .web-title-row{padding-inline:11px;gap:6px}
+ .study-web .web-brand{gap:6px}
+ .study-web .web-brand img{width:29px;height:29px}
+ .study-web .web-tools{gap:4px}
+ .study-web .web-tools button{padding-inline:7px}
+ .study-web .web-tools>a{width:29px}
+ .study-web .web-title-row+div>div{gap:4px;justify-content:center;padding:4px 12px 7px}
+ .study-web .web-title-row+div>div>div:first-child{font-size:11px}
+ .study-web .web-title-row+div>div>div:last-child{min-width:0;gap:7px;flex-basis:100%}
+ .study-web .web-title-row+div>div>div:last-child>div>span:last-child{display:inline;font-size:10px}
+ .study-web .nc-studio>section:first-child>.nc-head:first-child{align-items:start}
+ .study-web .nc-tasks>div{padding-inline:9px;gap:6px}
+ .study-web .nc-tasks input{width:19px;height:19px}
+ .study-web .nc-tasks button{line-height:1.4}
+ .study-web .nc-terms button{padding-inline:9px}
+ .study-web .nc-terms strong{font-size:15px}
+ .study-web .nc-lines button{padding:12px 7px}
+ .study-web .sd-pick,.study-web .nc-paper{min-width:0}
+ .study-web .nc-audio .flex.flex-wrap{gap:6px}
+ .study-web .nc-audio button{padding-inline:9px}
+ .study-web .nc-audio p{font-size:17px}
+}
+@media(max-width:382px){
+ .study-web .web-tools>button[title*="打卡"]{display:none}
+ .study-web .web-title-row+div>div>div:last-child>div>span:last-child{display:none}
+ .study-web .web-title-row+div>div>div:last-child{flex-basis:0}
+ .study-web .nc-tabs button{font-size:12px;padding-inline:3px}
+}
+@media (hover:none) and (pointer:coarse){
+ .study-web .nc-input{min-height:58px}
+ .study-web .web-tools>.relative button{min-width:36px}
+}
+
+/* Subtle custom scrollbar for subtitle & chat panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
